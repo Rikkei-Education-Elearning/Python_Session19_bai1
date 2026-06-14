@@ -27,8 +27,10 @@ def tinh_toan(ds):
             kda = calculte_kda(tuyen_thu=tuyen_thu)
         except ValueError:
             print(f"dữ liệu của tuyển thủ {name} không hợp lệ")
+            continue
         except ZeroDivisionError:
             print(f"tuyển thủ {name} có KDA hoàn hảo!")
+            continue
         print("Tuyển thủ", name, "có chỉ số KDA là:", kda)
 
 # Chạy hệ thống
